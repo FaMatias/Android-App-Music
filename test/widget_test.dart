@@ -53,8 +53,8 @@ void main() {
       s.setGenre('Rock');
       expect(s.visible.every((t) => t.genre == 'Rock'), isTrue);
       s.setGenre(null);
-      s.setQuery('mate');
-      expect(s.visible.map((t) => t.title), contains('Mate amargo'));
+      s.setQuery('sneaky');
+      expect(s.visible.map((t) => t.title), contains('Sneaky Snitch'));
       s.setQuery('');
       s.setSort('titulo');
       final titles = s.visible.map((t) => t.title).toList();

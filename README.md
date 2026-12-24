@@ -7,7 +7,7 @@ Demo web: https://famatias.github.io/Android-App-Music/
 ## Qué hace
 
 - Reproductor completo: play/pausa, siguiente/anterior, barra de progreso, volumen, velocidad (0.75x a 2x), aleatorio y repetir (todo / uno / nada).
-- Biblioteca de 16 temas libres (SoundHelix) con búsqueda por título, artista, álbum o género, filtro por género y orden por popularidad, título o artista.
+- Biblioteca de 45 temas reales y variados (Kevin MacLeod/Incompetech CC BY 4.0 y SoundHelix): jazz, clásica, folk, funk, disco, samba, noir, videojuegos y más con búsqueda por título, artista, álbum o género, filtro por género y orden por popularidad, título o artista.
 - Playlists propias: crear, borrar y sumar o quitar canciones desde el menú de cada tema.
 - Favoritos con corazón y sección propia.
 - Miniplayer fijo abajo y reproductor completo al tocarlo, con la cola "A continuación".

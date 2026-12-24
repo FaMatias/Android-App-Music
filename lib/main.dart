@@ -547,8 +547,9 @@ class SettingsPage extends StatelessWidget {
           leading: const Icon(Icons.info_outline),
           title: const Text('Acerca de'),
           subtitle: Text(
-              '${state.tracks.length} temas libres de SoundHelix, sin registro y sin claves. '
-              'Favoritos, playlists, tema y EQ se guardan en el dispositivo.'),
+              '${state.tracks.length} temas reales y variados, sin registro y sin claves. '
+              'Música de Kevin MacLeod (incompetech.com), licencia CC BY 4.0, '
+              'y ejemplos de SoundHelix. Favoritos, playlists, tema y EQ se guardan en el dispositivo.'),
         ),
       ],
     );
